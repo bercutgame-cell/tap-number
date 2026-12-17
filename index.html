@@ -51,12 +51,9 @@
     const app=document.getElementById('app');
     const number=document.getElementById('number');
     const themes=['theme-green','theme-blue','theme-violet','theme-amber'];
-    const sequence=[1,2,2];
-    let tapIndex=0;
     function next(){
-      const value=sequence[tapIndex%sequence.length];
-      const themeIndex=tapIndex%themes.length;
-      tapIndex++;
+      const value=Math.random()<0.5?1:2;
+      const themeIndex=Math.floor(Math.random()*themes.length);
       app.classList.remove(...themes);
       app.classList.add(themes[themeIndex],'started');
       number.textContent=String(value);
