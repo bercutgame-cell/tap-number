@@ -50,10 +50,12 @@
     const app=document.getElementById('app');
     const number=document.getElementById('number');
     const themes=['theme-green','theme-blue','theme-violet','theme-amber'];
-    let themeIndex=-1;
+    const sequence=[1,2,2];
+    let tapIndex=0;
     function next(){
-      const value=Math.random()<0.5?1:2;
-      themeIndex=(themeIndex+1)%themes.length;
+      const value=sequence[tapIndex%sequence.length];
+      tapIndex++;
+      const themeIndex=(tapIndex-1)%themes.length;
       app.classList.remove(...themes);
       app.classList.add(themes[themeIndex],'started');
       const fresh=number.cloneNode(false);
