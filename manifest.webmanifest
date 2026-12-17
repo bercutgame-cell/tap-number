@@ -1,0 +1,14 @@
+{
+  "name": "Tap Number",
+  "short_name": "Tap Number",
+  "description": "Переключение цифр 1 и 2 одним касанием",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020806",
+  "theme_color": "#020806",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
